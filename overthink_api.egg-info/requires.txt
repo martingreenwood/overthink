@@ -1,0 +1,8 @@
+fastapi[standard]>=0.128.0
+pydantic-settings>=2.7.0
+
+[dev]
+httpx>=0.28.0
+mypy>=1.14.0
+pytest>=8.3.0
+ruff>=0.8.0
